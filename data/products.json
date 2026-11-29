@@ -7745,9 +7745,7 @@
           "price": 75,
           "etsyListingId": 4543956162,
           "url": "https://www.etsy.com/listing/4543956162/daylily-original-cyanotype",
-          "available": false,
-          "goneOn": "2026-11-26",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -7783,8 +7781,7 @@
         "images/daylily-original-cyanotype/8344996269-small.jpg",
         "images/daylily-original-cyanotype/8297099078-small.jpg",
         "images/daylily-original-cyanotype/8344996273-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "daylily-garden-cyanotype",
