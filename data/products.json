@@ -3061,9 +3061,7 @@
           "price": 100,
           "etsyListingId": 1290876592,
           "url": "https://www.etsy.com/listing/1290876592/summer-garden-watercolor",
-          "available": false,
-          "goneOn": "2026-10-28",
-          "goneWhy": "expired"
+          "available": true
         }
       ],
       "description": [
@@ -3088,7 +3086,9 @@
       "etsyTitle": "Summer Garden Watercolor",
       "listedOn": "2022-09-13",
       "mergeKey": "original:summer garden watercolor",
-      "hidden": true
+      "thumbs": [
+        "images/summer-garden-watercolor/4209598397-small.jpg"
+      ]
     },
     {
       "id": "gobble-gobble-watercolor",
@@ -3680,7 +3680,10 @@
           "label": "Print, 11 × 14\"",
           "price": 75,
           "etsyListingId": 1495357403,
-          "url": "https://www.etsy.com/listing/1495357403/leaf-botanical-hand-pulled-print-black"
+          "url": "https://www.etsy.com/listing/1495357403/leaf-botanical-hand-pulled-print-black",
+          "available": false,
+          "goneOn": "2026-11-30",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -3706,7 +3709,8 @@
         "images/leaf-botanical-hand-pulled-print-black-and-white/5013701735-small.jpg",
         "images/leaf-botanical-hand-pulled-print-black-and-white/5013701907-small.jpg",
         "images/leaf-botanical-hand-pulled-print-black-and-white/4965439420-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "leaf-pattern-botanical-hand-pulled-print-multi-colored",
@@ -5023,7 +5027,10 @@
           "label": "Buy",
           "price": 22.22,
           "etsyListingId": 1845006665,
-          "url": "https://www.etsy.com/listing/1845006665/wanamakers-christmas-tree-acrylic"
+          "url": "https://www.etsy.com/listing/1845006665/wanamakers-christmas-tree-acrylic",
+          "available": false,
+          "goneOn": "2026-11-30",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -5052,7 +5059,8 @@
       "mergeKey": "other:wanamakers christmas tree acrylic ornament holiday keepsake",
       "thumbs": [
         "images/wanamakers-christmas-tree-acrylic-ornament-holiday-keepsake/6510903470-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "special-thanks-framed-giclee-print",
@@ -11382,6 +11390,200 @@
       "etsyTitle": "Sunflower Harvest Bouquet Original Art",
       "listedOn": "2024-08-23",
       "mergeKey": "original:sunflower harvest bouquet"
+    },
+    {
+      "id": "winter-daydream-original-fox-oil-painting",
+      "name": "Winter Daydream Original Fox Oil Painting",
+      "category": "paintings",
+      "subjects": [
+        "Landscapes"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "images": [
+        "images/winter-daydream-original-fox-oil-painting/9004166879.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376686.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376692.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376680.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376682.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376668.jpg",
+        "images/winter-daydream-original-fox-oil-painting/9004167243.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376664.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376674.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376656.jpg"
+      ],
+      "thumbs": [
+        "images/winter-daydream-original-fox-oil-painting/9004166879-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376686-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376692-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376680-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376682-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376668-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/9004167243-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376664-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376674-small.jpg",
+        "images/winter-daydream-original-fox-oil-painting/8956376656-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Winter Daydream Original Fox Oil Painting",
+          "label": "Original",
+          "price": 135,
+          "etsyListingId": 4629185640,
+          "url": "https://www.etsy.com/listing/4629185640/winter-daydream-original-fox-oil"
+        }
+      ],
+      "description": [
+        "\"Winter Daydream\"\nOriginal oil painting by M.\nMcVeigh.\nCapture a quiet, peaceful moment in nature with this original oil painting of a small red fox resting calmly in the snow. Painted with expressive brushwork, the rich russet and warm earthy tones of the fox create a cozy contrast against an atmospheric, swirling backdrop of icy blues, soft purples, and winter mist.\nWhether hung in a living room, bedroom, reading nook, or woodland cabin, this piece brings warmth, stillness, and charm to any space."
+      ],
+      "tags": [
+        "fox oil painting",
+        "winter wildlife art",
+        "11x14 oil painting",
+        "red fox art",
+        "snowfox",
+        "woodland animal",
+        "cozy cabin decor",
+        "winter landscape",
+        "animal lover gift",
+        "winter scene",
+        "snow painting",
+        "fox in snow"
+      ],
+      "etsySection": "Animals/Bird Art",
+      "etsyTitle": "Winter Daydream Original Fox Oil Painting",
+      "listedOn": "2026-11-30",
+      "mergeKey": "original:winter daydream fox oil painting"
+    },
+    {
+      "id": "shimmer-original-cyanotype-with-watercolor-and-gold-ink",
+      "name": "Shimmer Original Cyanotype with watercolor and gold ink",
+      "category": "cyanotypes",
+      "subjects": [],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "11 × 14 in",
+      "images": [
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004888675.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/8957097264.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889047.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889073.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889055.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889051.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889059.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/8957097274.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/8957097270.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889075.jpg"
+      ],
+      "thumbs": [
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004888675-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/8957097264-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889047-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889073-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889055-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889051-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889059-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/8957097274-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/8957097270-small.jpg",
+        "images/shimmer-original-cyanotype-with-watercolor-and-gold-ink/9004889075-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Shimmer Original Cyanotype with watercolor and gold ink",
+          "label": "Original, 11 × 14\"",
+          "price": 75,
+          "etsyListingId": 4629273348,
+          "url": "https://www.etsy.com/listing/4629273348/shimmer-original-cyanotype-with"
+        }
+      ],
+      "description": [
+        "Shimmer - Original Botanical\nCyanotype Painting with\nWatercolor & Gold Ink (Matted to 11×14\")\nBring a quiet touch of stardust and nature into your space with \"Shimmer,\" an original, one-of-a-kind mixed-media cyanotype.\nCreated using the traditional 19th-century sun-printing process, real botanical leaves are exposed to sunlight to form a deep, starry wash of Prussian blue. Each leaf silhouette is then hand-painted with luminous pastel watercolors and delicately outlined in shimmering metallic gold ink that catches the light as you walk past. This is matted in a white mat."
+      ],
+      "tags": [
+        "botanical vibes",
+        "cyanotype",
+        "sunprint",
+        "watercolor cyanotype",
+        "gold ink painting",
+        "nature lover gift",
+        "mixed media art",
+        "prussian blue art",
+        "abstracted botanical",
+        "indigo botanical art",
+        "11x14 matted art",
+        "one of a kind art",
+        "eucalyptus art"
+      ],
+      "etsySection": "Cyanotypes/Sunprint",
+      "etsyTitle": "Shimmer Original Cyanotype with watercolor and gold ink",
+      "listedOn": "2026-11-30",
+      "mergeKey": "original:shimmer cyanotype watercolor and gold ink"
+    },
+    {
+      "id": "fractured-botanical-original-cyanotype",
+      "name": "Fractured Botanical Original Cyanotype",
+      "category": "cyanotypes",
+      "subjects": [
+        "Leaves"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "11 × 14 in",
+      "images": [
+        "images/fractured-botanical-original-cyanotype/9005342191.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342371.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342347.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342343.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342365.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342377.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342335.jpg",
+        "images/fractured-botanical-original-cyanotype/8957552184.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342369.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342337.jpg"
+      ],
+      "thumbs": [
+        "images/fractured-botanical-original-cyanotype/9005342191-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342371-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342347-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342343-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342365-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342377-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342335-small.jpg",
+        "images/fractured-botanical-original-cyanotype/8957552184-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342369-small.jpg",
+        "images/fractured-botanical-original-cyanotype/9005342337-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Fractured Botanical Original Cyanotype",
+          "label": "Original, 11 × 14\"",
+          "price": 75,
+          "etsyListingId": 4629318659,
+          "url": "https://www.etsy.com/listing/4629318659/fractured-botanical-original-cyanotype"
+        }
+      ],
+      "description": [
+        "Played around with some sun-printing, watercolor, and gold ink for this one. Layered a few leaves under some cracked glass—which accidentally ended up looking like a cool spiderweb—and filled in the breaks with gold. Matted in 11x14 white mat for easy framing."
+      ],
+      "tags": [
+        "botanical vibes",
+        "colorful cyanotype",
+        "sunprint",
+        "nature art",
+        "works on paper",
+        "mixed media",
+        "abstracted cyanotype",
+        "leaf cyanotype",
+        "cracked glass art",
+        "hint of a spider",
+        "gold inked leaves",
+        "matted 11x14",
+        "unframed"
+      ],
+      "etsySection": "Cyanotypes/Sunprint",
+      "etsyTitle": "Fractured Botanical Original Cyanotype",
+      "listedOn": "2026-11-30",
+      "mergeKey": "original:fractured botanical cyanotype"
     }
   ]
 }
