@@ -11460,7 +11460,7 @@
       "name": "Shimmer Original Cyanotype with watercolor and gold ink",
       "category": "cyanotypes",
       "subjects": [],
-      "kind": "original",
+      "kind": "both",
       "oneOfAKind": true,
       "size": "11 × 14 in",
       "images": [
@@ -11491,9 +11491,27 @@
         {
           "title": "Shimmer Original Cyanotype with watercolor and gold ink",
           "label": "Original, 11 × 14\"",
-          "price": 75,
+          "price": 35,
           "etsyListingId": 4629273348,
-          "url": "https://www.etsy.com/listing/4629273348/shimmer-original-cyanotype-with"
+          "url": "https://www.etsy.com/listing/4629273348/shimmer-original-cyanotype-with",
+          "hasVariations": true,
+          "choices": [
+            {
+              "name": "11x14matted original",
+              "price": 75,
+              "available": true
+            },
+            {
+              "name": "8x10 matted print",
+              "price": 35,
+              "available": true
+            },
+            {
+              "name": "11x14 matted print",
+              "price": 45,
+              "available": true
+            }
+          ]
         }
       ],
       "description": [
@@ -11584,6 +11602,73 @@
       "etsyTitle": "Fractured Botanical Original Cyanotype",
       "listedOn": "2026-11-30",
       "mergeKey": "original:fractured botanical cyanotype"
+    },
+    {
+      "id": "garden-bits-original-cyanotype",
+      "name": "Garden Bits Original Cyanotype",
+      "category": "cyanotypes",
+      "subjects": [
+        "Florals",
+        "Leaves"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "11 × 14 in",
+      "images": [
+        "images/garden-bits-original-cyanotype/9005655145.jpg",
+        "images/garden-bits-original-cyanotype/8957866832.jpg",
+        "images/garden-bits-original-cyanotype/8957866820.jpg",
+        "images/garden-bits-original-cyanotype/9005655367.jpg",
+        "images/garden-bits-original-cyanotype/8957866822.jpg",
+        "images/garden-bits-original-cyanotype/9005655425.jpg",
+        "images/garden-bits-original-cyanotype/9005655401.jpg",
+        "images/garden-bits-original-cyanotype/8957866814.jpg",
+        "images/garden-bits-original-cyanotype/9005655397.jpg",
+        "images/garden-bits-original-cyanotype/9005655405.jpg"
+      ],
+      "thumbs": [
+        "images/garden-bits-original-cyanotype/9005655145-small.jpg",
+        "images/garden-bits-original-cyanotype/8957866832-small.jpg",
+        "images/garden-bits-original-cyanotype/8957866820-small.jpg",
+        "images/garden-bits-original-cyanotype/9005655367-small.jpg",
+        "images/garden-bits-original-cyanotype/8957866822-small.jpg",
+        "images/garden-bits-original-cyanotype/9005655425-small.jpg",
+        "images/garden-bits-original-cyanotype/9005655401-small.jpg",
+        "images/garden-bits-original-cyanotype/8957866814-small.jpg",
+        "images/garden-bits-original-cyanotype/9005655397-small.jpg",
+        "images/garden-bits-original-cyanotype/9005655405-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Garden Bits Original Cyanotype",
+          "label": "Original, 11 × 14\"",
+          "price": 75,
+          "etsyListingId": 4629368118,
+          "url": "https://www.etsy.com/listing/4629368118/garden-bits-original-cyanotype"
+        }
+      ],
+      "description": [
+        "Original cyanotype/sunprint made with leaves and petals from my backyard. Finished off with brightly colored watercolors. Perfect for any nature lover. Matted in a white 11x14 size. Not framed."
+      ],
+      "tags": [
+        "botanical vibes",
+        "leaves and petals",
+        "watercolor and gold",
+        "floral variety art",
+        "nature art",
+        "backyard findings",
+        "cyanotype",
+        "sunprint",
+        "whimsical art",
+        "works on paper",
+        "colorful art",
+        "blue and orange",
+        "floral bits"
+      ],
+      "etsySection": "Cyanotypes/Sunprint",
+      "etsyTitle": "Garden Bits Original Cyanotype",
+      "listedOn": "2026-11-30",
+      "mergeKey": "original:garden bits cyanotype"
     }
   ]
 }
