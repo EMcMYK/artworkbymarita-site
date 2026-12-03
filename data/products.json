@@ -11533,7 +11533,7 @@
         "eucalyptus art"
       ],
       "etsySection": "Cyanotypes/Sunprint",
-      "etsyTitle": "Shimmer Original Cyanotype with watercolor and gold ink",
+      "etsyTitle": "Shimmer Original Cyanotype",
       "listedOn": "2026-11-30",
       "mergeKey": "original:shimmer cyanotype watercolor and gold ink"
     },
@@ -11544,7 +11544,7 @@
       "subjects": [
         "Leaves"
       ],
-      "kind": "original",
+      "kind": "print",
       "oneOfAKind": true,
       "size": "11 × 14 in",
       "images": [
@@ -11575,9 +11575,27 @@
         {
           "title": "Fractured Botanical Original Cyanotype",
           "label": "Original, 11 × 14\"",
-          "price": 75,
+          "price": 35,
           "etsyListingId": 4629318659,
-          "url": "https://www.etsy.com/listing/4629318659/fractured-botanical-original-cyanotype"
+          "url": "https://www.etsy.com/listing/4629318659/fractured-botanical-original-cyanotype",
+          "hasVariations": true,
+          "choices": [
+            {
+              "name": "11x14original matted",
+              "price": 75,
+              "available": true
+            },
+            {
+              "name": "8x10 Matted Print",
+              "price": 35,
+              "available": true
+            },
+            {
+              "name": "11x14 Matted Print",
+              "price": 45,
+              "available": true
+            }
+          ]
         }
       ],
       "description": [
