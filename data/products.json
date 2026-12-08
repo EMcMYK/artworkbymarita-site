@@ -4670,7 +4670,10 @@
               "price": 81.27,
               "available": true
             }
-          ]
+          ],
+          "available": false,
+          "goneOn": "2026-12-08",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4686,7 +4689,8 @@
         "images/matte-canvas-framed-multi-color-usa-flag/6326772861-small.jpg",
         "images/matte-canvas-framed-multi-color-usa-flag/6326773637-small.jpg",
         "images/matte-canvas-framed-multi-color-usa-flag/6278718948-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "matte-canvas-framed-multi-color-singing-choir",
