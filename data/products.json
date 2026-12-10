@@ -17,7 +17,10 @@
           "label": "Original",
           "price": 200,
           "etsyListingId": 115168983,
-          "url": "https://www.etsy.com/listing/115168983/november-still-life-original-oil"
+          "url": "https://www.etsy.com/listing/115168983/november-still-life-original-oil",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -44,7 +47,8 @@
       "mergeKey": "original:november still life oil painting",
       "thumbs": [
         "images/november-still-life-original-oil-painting/395933324-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "original-oil-painting-black-eyed-susans-opening-up",
@@ -567,7 +571,10 @@
           "label": "Original, 16 × 20\"",
           "price": 200,
           "etsyListingId": 216771142,
-          "url": "https://www.etsy.com/listing/216771142/sienna-original-horse-painting"
+          "url": "https://www.etsy.com/listing/216771142/sienna-original-horse-painting",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -594,7 +601,8 @@
       "mergeKey": "original:sienna horse painting",
       "thumbs": [
         "images/sienna-original-horse-painting/705064656-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "rusty-cat-original-oil-painting",
@@ -910,7 +918,10 @@
           "label": "Original, 12 × 16\"",
           "price": 192,
           "etsyListingId": 513233838,
-          "url": "https://www.etsy.com/listing/513233838/lilacs-original-watercolor-painting"
+          "url": "https://www.etsy.com/listing/513233838/lilacs-original-watercolor-painting",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -937,7 +948,8 @@
       "mergeKey": "original:lilacs watercolor painting",
       "thumbs": [
         "images/lilacs-original-watercolor-painting/1235077893-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "the-old-bike-original-watercolor",
@@ -1391,7 +1403,10 @@
           "label": "Original, 11 × 14\"",
           "price": 140,
           "etsyListingId": 757026868,
-          "url": "https://www.etsy.com/listing/757026868/peace-valley-original-oil-painting"
+          "url": "https://www.etsy.com/listing/757026868/peace-valley-original-oil-painting",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -1416,7 +1431,8 @@
         "images/peace-valley-original-oil-painting/2202338831-small.jpg",
         "images/peace-valley-original-oil-painting/2202338889-small.jpg",
         "images/peace-valley-original-oil-painting/2154777732-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "love-is-love-art",
@@ -1529,7 +1545,10 @@
           "label": "Original",
           "price": 100,
           "etsyListingId": 781088093,
-          "url": "https://www.etsy.com/listing/781088093/serenity-original-watercolor"
+          "url": "https://www.etsy.com/listing/781088093/serenity-original-watercolor",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -1558,7 +1577,8 @@
         "images/serenity-original-watercolor/3285931164-small.jpg",
         "images/serenity-original-watercolor/3333625571-small.jpg",
         "images/serenity-original-watercolor/3333625667-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "waterlilies-original-oil-painting",
@@ -2424,7 +2444,10 @@
           "label": "framed",
           "price": 400,
           "etsyListingId": 1055563426,
-          "url": "https://www.etsy.com/listing/1055563426/autumn-still-life-framed-art"
+          "url": "https://www.etsy.com/listing/1055563426/autumn-still-life-framed-art",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -2448,7 +2471,8 @@
         "images/autumn-still-life-framed-art/3319096197-small.jpg",
         "images/autumn-still-life-framed-art/3271413912-small.jpg",
         "images/autumn-still-life-framed-art/3271414046-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "autumn-observation-original-oil-painting",
@@ -2469,7 +2493,10 @@
           "label": "Original",
           "price": 150,
           "etsyListingId": 1069542619,
-          "url": "https://www.etsy.com/listing/1069542619/autumn-observation-original-oil-painting"
+          "url": "https://www.etsy.com/listing/1069542619/autumn-observation-original-oil-painting",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -2499,7 +2526,8 @@
         "images/autumn-observation-original-oil-painting/3319172047-small.jpg",
         "images/autumn-observation-original-oil-painting/3271489992-small.jpg",
         "images/autumn-observation-original-oil-painting/3271490060-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "the-littlest-angel-original-painting",
@@ -2694,7 +2722,10 @@
           "label": "Original, 11 × 14\"",
           "price": 150,
           "etsyListingId": 1160400772,
-          "url": "https://www.etsy.com/listing/1160400772/sunflower-oil-painting-original-floral"
+          "url": "https://www.etsy.com/listing/1160400772/sunflower-oil-painting-original-floral",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -2722,7 +2753,8 @@
       "thumbs": [
         "images/sunflower-oil-painting/3651058676-small.jpg",
         "images/sunflower-oil-painting/3651058802-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "a-study-in-greens-kohler-park",
@@ -2860,7 +2892,10 @@
           "label": "Buy",
           "price": 100,
           "etsyListingId": 1255899720,
-          "url": "https://www.etsy.com/listing/1255899720/autumn-at-morris-arboretum"
+          "url": "https://www.etsy.com/listing/1255899720/autumn-at-morris-arboretum",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -2888,7 +2923,8 @@
       "thumbs": [
         "images/autumn-at-morris-arboretum/4017126864-small.jpg",
         "images/autumn-at-morris-arboretum/4017127614-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "a-hint-of-autumn-watercolor",
@@ -2960,7 +2996,10 @@
           "label": "Buy",
           "price": 100,
           "etsyListingId": 1287463875,
-          "url": "https://www.etsy.com/listing/1287463875/fresh-from-the-garden-floral-still-life"
+          "url": "https://www.etsy.com/listing/1287463875/fresh-from-the-garden-floral-still-life",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -2992,7 +3031,8 @@
         "images/fresh-from-the-garden-floral-still-life/4134972411-small.jpg",
         "images/fresh-from-the-garden-floral-still-life/4087320632-small.jpg",
         "images/fresh-from-the-garden-floral-still-life/4154820767-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "winter",
@@ -3110,7 +3150,10 @@
           "label": "Buy",
           "price": 100,
           "etsyListingId": 1314029779,
-          "url": "https://www.etsy.com/listing/1314029779/gobble-gobble-watercolor"
+          "url": "https://www.etsy.com/listing/1314029779/gobble-gobble-watercolor",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -3135,7 +3178,8 @@
         "images/gobble-gobble-watercolor/4201478802-small.jpg",
         "images/gobble-gobble-watercolor/4249134573-small.jpg",
         "images/gobble-gobble-watercolor/4201480960-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "classic-matte-paper-poster-size",
@@ -4254,7 +4298,10 @@
           "label": "Buy",
           "price": 150,
           "etsyListingId": 1688996421,
-          "url": "https://www.etsy.com/listing/1688996421/flying"
+          "url": "https://www.etsy.com/listing/1688996421/flying",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4289,7 +4336,8 @@
         "images/flying/6910409977-small.jpg",
         "images/flying/6862429490-small.jpg",
         "images/flying/6862429492-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "blue-moon-abstract-painting",
@@ -4374,7 +4422,10 @@
           "label": "Original",
           "price": 150,
           "etsyListingId": 1713816413,
-          "url": "https://www.etsy.com/listing/1713816413/sunflower-field-original-painting"
+          "url": "https://www.etsy.com/listing/1713816413/sunflower-field-original-painting",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4401,7 +4452,8 @@
       "mergeKey": "original:sunflower field painting",
       "thumbs": [
         "images/sunflower-field-original-painting/5914820260-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "original-pink-tiger-lily-painting-floral-garden-art",
@@ -4728,7 +4780,10 @@
               "price": 81.27,
               "available": true
             }
-          ]
+          ],
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4744,7 +4799,8 @@
         "images/matte-canvas-framed-multi-color-singing-choir/6281143566-small.jpg",
         "images/matte-canvas-framed-multi-color-singing-choir/6281144996-small.jpg",
         "images/matte-canvas-framed-multi-color-singing-choir/6281146314-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "blue-skies-over-philly",
@@ -4827,7 +4883,10 @@
           "label": "Buy",
           "price": 320,
           "etsyListingId": 1805741330,
-          "url": "https://www.etsy.com/listing/1805741330/rose-of-sharon-painting"
+          "url": "https://www.etsy.com/listing/1805741330/rose-of-sharon-painting",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4858,7 +4917,8 @@
         "images/rose-of-sharon-painting/6399984450-small.jpg",
         "images/rose-of-sharon-painting/6448077529-small.jpg",
         "images/rose-of-sharon-painting/6448077523-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "a-walk-in-the-park-oil-painting",
@@ -4888,7 +4948,10 @@
           "label": "Buy",
           "price": 154,
           "etsyListingId": 1808567152,
-          "url": "https://www.etsy.com/listing/1808567152/a-walk-in-the-park-oil-painting"
+          "url": "https://www.etsy.com/listing/1808567152/a-walk-in-the-park-oil-painting",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4924,7 +4987,8 @@
         "images/a-walk-in-the-park-oil-painting/6462245449-small.jpg",
         "images/a-walk-in-the-park-oil-painting/6462245143-small.jpg",
         "images/a-walk-in-the-park-oil-painting/6414149900-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "blue-eyed-kitten",
@@ -5090,7 +5154,10 @@
           "label": "Print, framed",
           "price": 250,
           "etsyListingId": 1847508325,
-          "url": "https://www.etsy.com/listing/1847508325/special-thanks-framed-giclee-print"
+          "url": "https://www.etsy.com/listing/1847508325/special-thanks-framed-giclee-print",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -5123,7 +5190,8 @@
         "images/special-thanks-framed-giclee-print/6519818618-small.jpg",
         "images/special-thanks-framed-giclee-print/6567936031-small.jpg",
         "images/special-thanks-framed-giclee-print/6567936041-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "fine-art-prints-robin-redbreast-bathing-watercolor-painting",
@@ -5401,7 +5469,10 @@
           "label": "Print",
           "price": 17.35,
           "etsyListingId": 1889970932,
-          "url": "https://www.etsy.com/listing/1889970932/art-by-marita-mcveigh-matte-vertical"
+          "url": "https://www.etsy.com/listing/1889970932/art-by-marita-mcveigh-matte-vertical",
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -5430,7 +5501,8 @@
       "mergeKey": "print:by marita mcveigh",
       "thumbs": [
         "images/art-by-marita-mcveigh-matte-vertical-posters/6796833720-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "st-michael-s-church-philadelphia-framed-watercolor-art-print",
@@ -6291,7 +6363,10 @@
               "price": 65,
               "available": true
             }
-          ]
+          ],
+          "available": false,
+          "goneOn": "2026-12-10",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -6324,7 +6399,8 @@
         "images/framed-winter-bird-canvas-print/7358929502-small.jpg",
         "images/framed-winter-bird-canvas-print/7358930408-small.jpg",
         "images/framed-winter-bird-canvas-print/7358931918-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "philadelphia-city-hall-snowy-clock-tower-spiral-notebook",
@@ -11691,6 +11767,72 @@
       "etsyTitle": "Garden Bits Original Cyanotype",
       "listedOn": "2026-11-30",
       "mergeKey": "original:garden bits cyanotype"
+    },
+    {
+      "id": "vintage-love-original-oil-painting",
+      "name": "Vintage Love Original Oil Painting",
+      "category": "paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "8 × 10 in",
+      "images": [
+        "images/vintage-love-original-oil-painting/9059599475.jpg",
+        "images/vintage-love-original-oil-painting/9059599871.jpg",
+        "images/vintage-love-original-oil-painting/9011775884.jpg",
+        "images/vintage-love-original-oil-painting/9059599881.jpg",
+        "images/vintage-love-original-oil-painting/9059599907.jpg",
+        "images/vintage-love-original-oil-painting/9059599893.jpg",
+        "images/vintage-love-original-oil-painting/9059599891.jpg",
+        "images/vintage-love-original-oil-painting/9059599869.jpg",
+        "images/vintage-love-original-oil-painting/9011775906.jpg",
+        "images/vintage-love-original-oil-painting/9011775902.jpg"
+      ],
+      "thumbs": [
+        "images/vintage-love-original-oil-painting/9059599475-small.jpg",
+        "images/vintage-love-original-oil-painting/9059599871-small.jpg",
+        "images/vintage-love-original-oil-painting/9011775884-small.jpg",
+        "images/vintage-love-original-oil-painting/9059599881-small.jpg",
+        "images/vintage-love-original-oil-painting/9059599907-small.jpg",
+        "images/vintage-love-original-oil-painting/9059599893-small.jpg",
+        "images/vintage-love-original-oil-painting/9059599891-small.jpg",
+        "images/vintage-love-original-oil-painting/9059599869-small.jpg",
+        "images/vintage-love-original-oil-painting/9011775906-small.jpg",
+        "images/vintage-love-original-oil-painting/9011775902-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Vintage Love Original Oil Painting",
+          "label": "Original, 8 × 10\"",
+          "price": 80,
+          "etsyListingId": 4636355216,
+          "url": "https://www.etsy.com/listing/4636355216/vintage-love-original-oil-painting"
+        }
+      ],
+      "description": [
+        "Vintage Love captures a quiet, nostalgic moment: lush red roses gathered in a round glass vase, painted in a loose, painterly style with soft edges and rich, velvety brushwork. Designed to bring warmth and timeless romance to a shelf, bedside table, or gallery wall. Measures 8x10 oil painting on board. unframed."
+      ],
+      "tags": [
+        "red rose art",
+        "still life",
+        "floral art",
+        "cottage core",
+        "granny core",
+        "vintage vibe",
+        "8x10",
+        "oil painting",
+        "valentines",
+        "unframed",
+        "roses",
+        "alla prima",
+        "small art"
+      ],
+      "etsySection": "Floral Art",
+      "etsyTitle": "Vintage Love Original Oil Painting",
+      "listedOn": "2026-12-09",
+      "mergeKey": "original:vintage love oil painting"
     }
   ]
 }
