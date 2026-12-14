@@ -422,7 +422,10 @@
           "label": "Original, 16 × 20\"",
           "price": 200,
           "etsyListingId": 202585239,
-          "url": "https://www.etsy.com/listing/202585239/flowers-for-mommy-original-oil-painting"
+          "url": "https://www.etsy.com/listing/202585239/flowers-for-mommy-original-oil-painting",
+          "available": false,
+          "goneOn": "2026-12-14",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -449,7 +452,8 @@
       "mergeKey": "original:flowers for mommy oil painting",
       "thumbs": [
         "images/flowers-for-mommy-original-oil-painting/650153360-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "south-perkasie-covered-bridge-original-oil-painting",
@@ -1150,7 +1154,10 @@
           "label": "Original",
           "price": 100,
           "etsyListingId": 674250287,
-          "url": "https://www.etsy.com/listing/674250287/fading-blossom-original-watercolor"
+          "url": "https://www.etsy.com/listing/674250287/fading-blossom-original-watercolor",
+          "available": false,
+          "goneOn": "2026-12-14",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -1177,7 +1184,8 @@
       "mergeKey": "original:fading blossom watercolor painting",
       "thumbs": [
         "images/fading-blossom-original-watercolor-painting/1790009339-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "blue-pattern-with-flower-original-linocut",
