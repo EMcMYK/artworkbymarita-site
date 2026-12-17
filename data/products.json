@@ -169,9 +169,7 @@
           "price": 250,
           "etsyListingId": 158804551,
           "url": "https://www.etsy.com/listing/158804551/caladium-original-oil-painting",
-          "available": false,
-          "goneOn": "2026-11-22",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -198,8 +196,7 @@
       "mergeKey": "original:caladium oil painting",
       "thumbs": [
         "images/caladium-original-oil-painting/506507664-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "original-signed-etching-laundry-day",
@@ -2613,9 +2610,7 @@
           "price": 235,
           "etsyListingId": 1107969595,
           "url": "https://www.etsy.com/listing/1107969595/curious-original-framed-bird-art",
-          "available": false,
-          "goneOn": "2026-11-22",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -2645,8 +2640,7 @@
         "images/curious-original-framed-bird-art/3418863852-small.jpg",
         "images/curious-original-framed-bird-art/3418863888-small.jpg",
         "images/curious-original-framed-bird-art/3466537543-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "first-snowfall-painting",
@@ -2952,7 +2946,10 @@
           "label": "Buy",
           "price": 100,
           "etsyListingId": 1265692492,
-          "url": "https://www.etsy.com/listing/1265692492/a-hint-of-autumn-watercolor"
+          "url": "https://www.etsy.com/listing/1265692492/a-hint-of-autumn-watercolor",
+          "available": false,
+          "goneOn": "2026-12-17",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -2979,7 +2976,8 @@
       "mergeKey": "original:a hint of autumn watercolor",
       "thumbs": [
         "images/a-hint-of-autumn-watercolor/4056089592-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "fresh-from-the-garden-floral-still-life",
@@ -11841,6 +11839,54 @@
       "etsyTitle": "Vintage Love Original Oil Painting",
       "listedOn": "2026-12-09",
       "mergeKey": "original:vintage love oil painting"
+    },
+    {
+      "id": "winter-walk-original-painting",
+      "name": "Winter Walk Original Painting",
+      "category": "paintings",
+      "subjects": [
+        "Landscapes"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "8 × 12 in",
+      "images": [
+        "images/winter-walk-original-painting/1213592348.jpg"
+      ],
+      "thumbs": [
+        "images/winter-walk-original-painting/1213592348-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Winter Walk Original Painting",
+          "label": "Original, 8 × 12\"",
+          "price": 50,
+          "etsyListingId": 521055688,
+          "url": "https://www.etsy.com/listing/521055688/winter-walk-original-painting"
+        }
+      ],
+      "description": [
+        "This Winter Landscape scene is painted with watercolors and acrylic paint. It is painted on Arches 140lb cold pressed paper. It is not framed. The measurements are 8x12 inches. I was inspired to paint this winter scene from a photo I took of a walking bridge along Lincoln Drive in Philadelphia. I added the child walking their dog to add some life to the scene. This is an original painting."
+      ],
+      "tags": [
+        "winter landscape",
+        "dog walker",
+        "walking bridge",
+        "winter",
+        "icy stream",
+        "snow",
+        "nature",
+        "decor",
+        "works on paper",
+        "watercolor",
+        "acrylic",
+        "winter scene",
+        "Lincoln Dr"
+      ],
+      "etsySection": "Original Art",
+      "etsyTitle": "Winter Walk Original Painting",
+      "listedOn": "2017-06-04",
+      "mergeKey": "original:winter walk painting"
     }
   ]
 }
