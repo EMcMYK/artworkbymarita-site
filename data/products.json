@@ -920,9 +920,7 @@
           "price": 192,
           "etsyListingId": 513233838,
           "url": "https://www.etsy.com/listing/513233838/lilacs-original-watercolor-painting",
-          "available": false,
-          "goneOn": "2026-12-10",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -949,8 +947,7 @@
       "mergeKey": "original:lilacs watercolor painting",
       "thumbs": [
         "images/lilacs-original-watercolor-painting/1235077893-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "the-old-bike-original-watercolor",
@@ -1409,9 +1406,7 @@
           "price": 140,
           "etsyListingId": 757026868,
           "url": "https://www.etsy.com/listing/757026868/peace-valley-original-oil-painting",
-          "available": false,
-          "goneOn": "2026-12-10",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -1436,8 +1431,7 @@
         "images/peace-valley-original-oil-painting/2202338831-small.jpg",
         "images/peace-valley-original-oil-painting/2202338889-small.jpg",
         "images/peace-valley-original-oil-painting/2154777732-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "love-is-love-art",
@@ -2124,7 +2118,10 @@
           "label": "Original",
           "price": 400,
           "etsyListingId": 857546376,
-          "url": "https://www.etsy.com/listing/857546376/morgan-log-house-original-painting"
+          "url": "https://www.etsy.com/listing/857546376/morgan-log-house-original-painting",
+          "available": false,
+          "goneOn": "2026-12-19",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -2150,7 +2147,8 @@
         "images/morgan-log-house-original-painting/2830192127-small.jpg",
         "images/morgan-log-house-original-painting/2782515002-small.jpg",
         "images/morgan-log-house-original-painting/2782527942-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "autumn-in-woodstock-watercolor",
@@ -4247,7 +4245,10 @@
           "label": "Buy",
           "price": 100,
           "etsyListingId": 1659316722,
-          "url": "https://www.etsy.com/listing/1659316722/mushroom-family-painting"
+          "url": "https://www.etsy.com/listing/1659316722/mushroom-family-painting",
+          "available": false,
+          "goneOn": "2026-12-19",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4278,7 +4279,8 @@
         "images/mushroom-family-painting/5739914282-small.jpg",
         "images/mushroom-family-painting/5787988009-small.jpg",
         "images/mushroom-family-painting/5739914328-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "flying",
@@ -4599,7 +4601,10 @@
           "label": "Original",
           "price": 100,
           "etsyListingId": 1775030180,
-          "url": "https://www.etsy.com/listing/1775030180/seed-pods-original-painting"
+          "url": "https://www.etsy.com/listing/1775030180/seed-pods-original-painting",
+          "available": false,
+          "goneOn": "2026-12-19",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -4628,7 +4633,8 @@
         "images/seed-pods-original-painting/6297106597-small.jpg",
         "images/seed-pods-original-painting/6249052774-small.jpg",
         "images/seed-pods-original-painting/6297106075-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "valley-green-print-matte-canvas",
@@ -5923,7 +5929,10 @@
           "label": "Original",
           "price": 75,
           "etsyListingId": 4359367077,
-          "url": "https://www.etsy.com/listing/4359367077/seagull-painting-original-gouache-art-on"
+          "url": "https://www.etsy.com/listing/4359367077/seagull-painting-original-gouache-art-on",
+          "available": false,
+          "goneOn": "2026-12-19",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -5955,7 +5964,8 @@
         "images/seagull-painting-original-gouache-art-on-watercolor-paper/7147473832-small.jpg",
         "images/seagull-painting-original-gouache-art-on-watercolor-paper/7195463197-small.jpg",
         "images/seagull-painting-original-gouache-art-on-watercolor-paper/7195463255-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "water-lily-garden-art",
@@ -11887,6 +11897,47 @@
       "etsyTitle": "Winter Walk Original Painting",
       "listedOn": "2017-06-04",
       "mergeKey": "original:winter walk painting"
+    },
+    {
+      "id": "original-primrose-oil-painting-bright-floral-wall-art",
+      "name": "Original Primrose Oil Painting: Bright Floral Wall Art",
+      "category": "paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "images": [
+        "images/original-primrose-oil-painting-bright-floral-wall-art/4307795673.jpg"
+      ],
+      "thumbs": [
+        "images/original-primrose-oil-painting-bright-floral-wall-art/4307795673-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Original Primrose Oil Painting: Bright Floral Wall Art",
+          "label": "Original",
+          "price": 150,
+          "etsyListingId": 1313141640,
+          "url": "https://www.etsy.com/listing/1313141640/original-primrose-oil-painting-bright"
+        }
+      ],
+      "description": [
+        "Original Oil painting of pretty primrose flowers painted in bright colors. This is not framed but it can be hung as is."
+      ],
+      "tags": [
+        "primrose art",
+        "floral art",
+        "garden art",
+        "pink flowers",
+        "neon green color",
+        "flowers",
+        "nature art"
+      ],
+      "etsySection": "Floral Art",
+      "etsyTitle": "Original Primrose Oil Painting: Bright Floral Wall Art",
+      "listedOn": "2022-10-17",
+      "mergeKey": "original:primrose oil painting bright floral"
     }
   ]
 }
