@@ -8072,7 +8072,10 @@
               "price": 152.15,
               "available": true
             }
-          ]
+          ],
+          "available": false,
+          "goneOn": "2026-12-20",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -8110,7 +8113,8 @@
         "images/white-snowflakes-on-navy-blue-ceramic-ornament/8400617432-small.jpg",
         "images/white-snowflakes-on-navy-blue-ceramic-ornament/8448499301-small.jpg",
         "images/white-snowflakes-on-navy-blue-ceramic-ornament/8400618796-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "sassafras-leaves-cyanotype-print",
