@@ -11942,6 +11942,113 @@
       "etsyTitle": "Original Primrose Oil Painting: Bright Floral Wall Art",
       "listedOn": "2022-10-17",
       "mergeKey": "original:primrose oil painting bright floral"
+    },
+    {
+      "id": "handmade-coiled-yarn-bowl",
+      "name": "Handmade Coiled Yarn Bowl",
+      "category": "paintings",
+      "subjects": [],
+      "kind": "original",
+      "oneOfAKind": true,
+      "images": [
+        "images/handmade-coiled-yarn-bowl/9073601930.jpg",
+        "images/handmade-coiled-yarn-bowl/9121428399.jpg",
+        "images/handmade-coiled-yarn-bowl/9073601940.jpg",
+        "images/handmade-coiled-yarn-bowl/9121428409.jpg",
+        "images/handmade-coiled-yarn-bowl/9121428411.jpg"
+      ],
+      "thumbs": [
+        "images/handmade-coiled-yarn-bowl/9073601930-small.jpg",
+        "images/handmade-coiled-yarn-bowl/9121428399-small.jpg",
+        "images/handmade-coiled-yarn-bowl/9073601940-small.jpg",
+        "images/handmade-coiled-yarn-bowl/9121428409-small.jpg",
+        "images/handmade-coiled-yarn-bowl/9121428411-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Handmade Coiled Yarn Bowl , Speckled Cream Rope Basket with Star Button, Rustic Catch-All for Keys Jewelry Trinkets",
+          "label": "Buy",
+          "price": 38,
+          "etsyListingId": 4644899431,
+          "url": "https://www.etsy.com/listing/4644899431/handmade-coiled-yarn-bowl-8-inch"
+        }
+      ],
+      "description": [
+        "Hand-coiled  yarn basket  wrapped around rope, this speckled cream bowl is finished with a small round star-pattern button on the rim. At 8 inches across the top and 3 inches tall, it's just right as a catch-all for keys, jewelry, or little treasures, or as a soft rustic accent on a table or dresser. Each piece is made by hand, so no two are exactly alike. Spot clean as needed."
+      ],
+      "tags": [
+        "coiled yarn bowl",
+        "rope basket handmade",
+        "catch all dish",
+        "rustic home decor",
+        "speckled cream bowl",
+        "trinket dish",
+        "key bowl entryway",
+        "jewelry holder bowl",
+        "handmade basket gift",
+        "boho table decor",
+        "yarn wrapped rope",
+        "small storage basket",
+        "housewarming gift"
+      ],
+      "etsySection": "Handmade Baskets",
+      "etsyTitle": "Handmade Coiled Yarn Bowl , Speckled Cream Rope Basket with Star Button, Rustic Catch-All for Keys Jewelry Trinkets",
+      "listedOn": "2026-12-20",
+      "mergeKey": "original:handmade coiled yarn bowl"
+    },
+    {
+      "id": "peachy-original-oil-painting",
+      "name": "Peachy — Original Oil Painting",
+      "category": "paintings",
+      "subjects": [],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "8 × 10 in",
+      "images": [
+        "images/peachy-original-oil-painting/9079381012.jpg",
+        "images/peachy-original-oil-painting/9127205903.jpg",
+        "images/peachy-original-oil-painting/9079381014.jpg",
+        "images/peachy-original-oil-painting/9079381010.jpg",
+        "images/peachy-original-oil-painting/9127205899.jpg"
+      ],
+      "thumbs": [
+        "images/peachy-original-oil-painting/9079381012-small.jpg",
+        "images/peachy-original-oil-painting/9127205903-small.jpg",
+        "images/peachy-original-oil-painting/9079381014-small.jpg",
+        "images/peachy-original-oil-painting/9079381010-small.jpg",
+        "images/peachy-original-oil-painting/9127205899-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Peachy — Original Oil Painting, Peach on the Branch, 8x10, Unframed",
+          "label": "Original, 8 × 10\"",
+          "price": 80,
+          "etsyListingId": 4645652818,
+          "url": "https://www.etsy.com/listing/4645652818/peachy-original-oil-painting-peach-on"
+        }
+      ],
+      "description": [
+        "\"Peachy\" is an original oil painting of a ripe peach hanging among green leaves and small pink blossoms, painted in joyful, saturated color. It's 8 x 10 inches, oil on board, unframed, and signed by the artist. A one-of-a-kind piece — not a print. It fits a standard 8x10 frame, so you can frame it to suit your space. Free shipping."
+      ],
+      "tags": [
+        "peach painting",
+        "fruit art",
+        "peach art",
+        "kitchen wall art",
+        "botanical painting",
+        "small oil painting",
+        "8x10 painting",
+        "unframed art",
+        "colorful fruit",
+        "orchard art",
+        "still life painting",
+        "gift for cook",
+        "original oil art"
+      ],
+      "etsySection": "Original Art",
+      "etsyTitle": "Peachy — Original Oil Painting, Peach on the Branch, 8x10, Unframed",
+      "listedOn": "2026-12-21",
+      "mergeKey": "original:peachy oil painting"
     }
   ]
 }
