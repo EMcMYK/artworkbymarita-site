@@ -12049,6 +12049,59 @@
       "etsyTitle": "Peachy — Original Oil Painting, Peach on the Branch, 8x10, Unframed",
       "listedOn": "2026-12-21",
       "mergeKey": "original:peachy oil painting"
+    },
+    {
+      "id": "handmade-coiled-basket",
+      "name": "Handmade Coiled Basket",
+      "category": "paintings",
+      "subjects": [],
+      "kind": "original",
+      "oneOfAKind": true,
+      "images": [
+        "images/handmade-coiled-basket/9143774329.jpg",
+        "images/handmade-coiled-basket/9095949536.jpg",
+        "images/handmade-coiled-basket/9095949532.jpg",
+        "images/handmade-coiled-basket/9095949534.jpg",
+        "images/handmade-coiled-basket/9095949538.jpg"
+      ],
+      "thumbs": [
+        "images/handmade-coiled-basket/9143774329-small.jpg",
+        "images/handmade-coiled-basket/9095949536-small.jpg",
+        "images/handmade-coiled-basket/9095949532-small.jpg",
+        "images/handmade-coiled-basket/9095949534-small.jpg",
+        "images/handmade-coiled-basket/9095949538-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Handmade Coiled Basket, Orange Green White T-Shirt Yarn Bowl with Star Button, Oval Catch-All for Keys Jewelry Trinkets",
+          "label": "Buy",
+          "price": 38,
+          "etsyListingId": 4647868989,
+          "url": "https://www.etsy.com/listing/4647868989/handmade-coiled-basket-orange-green"
+        }
+      ],
+      "description": [
+        "This slightly oval coiled basket is handmade by me, stitch by stitch, from t-shirt yarn in cheerful orange, white, and lime green, finished with a decorative star button on the rim. It measures about 6.5 inches across and 3 inches high — just right for keys by the door, jewelry on a dresser, or little treasures anywhere. One of a kind, made with love. Free shipping."
+      ],
+      "tags": [
+        "coiled basket",
+        "t shirt yarn basket",
+        "handmade basket",
+        "orange basket",
+        "catch all bowl",
+        "key bowl",
+        "jewelry dish",
+        "fabric basket",
+        "oval basket",
+        "boho basket",
+        "trinket bowl",
+        "colorful basket",
+        "gift for her"
+      ],
+      "etsySection": "Handmade Baskets",
+      "etsyTitle": "Handmade Coiled Basket, Orange Green White T-Shirt Yarn Bowl with Star Button, Oval Catch-All for Keys Jewelry Trinkets",
+      "listedOn": "2026-12-24",
+      "mergeKey": "original:handmade coiled basket"
     }
   ]
 }
