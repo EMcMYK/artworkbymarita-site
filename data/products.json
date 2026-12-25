@@ -7983,9 +7983,7 @@
           "price": 75,
           "etsyListingId": 4544437414,
           "url": "https://www.etsy.com/listing/4544437414/maple-leaves-original-cyanotype",
-          "available": false,
-          "goneOn": "2026-11-27",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -8021,8 +8019,7 @@
         "images/maple-leaves-original-cyanotype/8348420107-small.jpg",
         "images/maple-leaves-original-cyanotype/8300525486-small.jpg",
         "images/maple-leaves-original-cyanotype/8348420085-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "white-snowflakes-on-navy-blue-ceramic-ornament",
@@ -11948,7 +11945,7 @@
       "name": "Handmade Coiled Yarn Bowl",
       "category": "gifts",
       "subjects": [],
-      "kind": "original",
+      "kind": "other",
       "oneOfAKind": true,
       "images": [
         "images/handmade-coiled-yarn-bowl/9073601930.jpg",
@@ -12055,7 +12052,7 @@
       "name": "Handmade Coiled Basket",
       "category": "gifts",
       "subjects": [],
-      "kind": "original",
+      "kind": "other",
       "oneOfAKind": true,
       "images": [
         "images/handmade-coiled-basket/9143774329.jpg",
@@ -12102,6 +12099,65 @@
       "etsyTitle": "Handmade Coiled Basket, Orange Green White T-Shirt Yarn Bowl with Star Button, Oval Catch-All for Keys Jewelry Trinkets",
       "listedOn": "2026-12-24",
       "mergeKey": "original:handmade coiled basket"
+    },
+    {
+      "id": "no-thorns-original-acrylic-painting",
+      "name": "No Thorns Original Acrylic painting",
+      "category": "paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "images": [
+        "images/no-thorns-original-acrylic-painting/5820463459.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400726.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400730.jpg",
+        "images/no-thorns-original-acrylic-painting/5820462511.jpg",
+        "images/no-thorns-original-acrylic-painting/5820462509.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400728.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400836.jpg"
+      ],
+      "thumbs": [
+        "images/no-thorns-original-acrylic-painting/5820463459-small.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400726-small.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400730-small.jpg",
+        "images/no-thorns-original-acrylic-painting/5820462511-small.jpg",
+        "images/no-thorns-original-acrylic-painting/5820462509-small.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400728-small.jpg",
+        "images/no-thorns-original-acrylic-painting/5772400836-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "No Thorns Original Acrylic painting",
+          "label": "Original",
+          "price": 100,
+          "etsyListingId": 1666735968,
+          "url": "https://www.etsy.com/listing/1666735968/no-thorns-original-acrylic-painting"
+        }
+      ],
+      "description": [
+        "I was inspired to do this painting from a beautiful bouquet of deep red roses given to me by my husband for our anniversary. I painted this on gessoed canvas paper. It is not framed so you can frame it according to your liking. This was painted alla prima meaning all in one sitting."
+      ],
+      "tags": [
+        "rose art",
+        "red roses",
+        "a dozen roses",
+        "no thorns",
+        "gift for rose lover",
+        "gift for her",
+        "colorful",
+        "still life",
+        "floral art",
+        "flowers",
+        "colorful art",
+        "love",
+        "garden art"
+      ],
+      "etsySection": "Floral Art",
+      "etsyTitle": "No Thorns Original Acrylic painting",
+      "listedOn": "2024-02-18",
+      "mergeKey": "original:no thorns acrylic painting"
     }
   ]
 }
