@@ -8326,7 +8326,10 @@
           "label": "Print, 11 × 14\"",
           "price": 45,
           "etsyListingId": 4561961948,
-          "url": "https://www.etsy.com/listing/4561961948/maple-leaves-cyanotype-print"
+          "url": "https://www.etsy.com/listing/4561961948/maple-leaves-cyanotype-print",
+          "available": false,
+          "goneOn": "2026-12-26",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -8359,7 +8362,8 @@
         "images/maple-leaves-cyanotype-print/8426809240-small.jpg",
         "images/maple-leaves-cyanotype-print/8474680127-small.jpg",
         "images/maple-leaves-cyanotype-print/8474680111-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "daylilies-cyanotype-print",
