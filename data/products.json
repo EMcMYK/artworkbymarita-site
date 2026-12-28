@@ -8390,7 +8390,10 @@
           "label": "Print, 11 × 14\"",
           "price": 45,
           "etsyListingId": 4563215497,
-          "url": "https://www.etsy.com/listing/4563215497/daylilies-cyanotype-print"
+          "url": "https://www.etsy.com/listing/4563215497/daylilies-cyanotype-print",
+          "available": false,
+          "goneOn": "2026-12-28",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -8423,7 +8426,8 @@
         "images/daylilies-cyanotype-print/8436087320-small.jpg",
         "images/daylilies-cyanotype-print/8483956441-small.jpg",
         "images/daylilies-cyanotype-print/8436087312-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "black-eyed-susan-s",
@@ -12162,6 +12166,129 @@
       "etsyTitle": "No Thorns Original Acrylic painting",
       "listedOn": "2024-02-18",
       "mergeKey": "original:no thorns acrylic painting"
+    },
+    {
+      "id": "snowy-chickadee-original-oil-painting",
+      "name": "Snowy Chickadee — Original Oil Painting",
+      "category": "paintings",
+      "subjects": [],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "8 × 10 in",
+      "images": [
+        "images/snowy-chickadee-original-oil-painting/9164244855.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430126.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430142.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430146.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430138.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430140.jpg",
+        "images/snowy-chickadee-original-oil-painting/9164244895.jpg",
+        "images/snowy-chickadee-original-oil-painting/9164244961.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430206.jpg"
+      ],
+      "thumbs": [
+        "images/snowy-chickadee-original-oil-painting/9164244855-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430126-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430142-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430146-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430138-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430140-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9164244895-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9164244961-small.jpg",
+        "images/snowy-chickadee-original-oil-painting/9116430206-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Snowy Chickadee — Original Oil Painting, Chickadee on a Snowy Branch, 8x10, Unframed",
+          "label": "Original, 8 × 10\"",
+          "price": 80,
+          "etsyListingId": 4650423341,
+          "url": "https://www.etsy.com/listing/4650423341/snowy-chickadee-original-oil-painting"
+        }
+      ],
+      "description": [
+        "A plump little chickadee, all fluffed up against the falling snow, perched on a snowy branch. This is an original oil painting, 8 x 10 inches, oil on board, unframed and signed. One of a kind — not a print. Fits a standard 8x10 frame, so you can choose one that suits your home. Free shipping."
+      ],
+      "tags": [
+        "chickadee painting",
+        "bird art",
+        "winter bird",
+        "chickadee art",
+        "small oil painting",
+        "8x10 painting",
+        "unframed art",
+        "winter wall art",
+        "snow painting",
+        "original oil art",
+        "bird lover gift",
+        "cottage wall art",
+        "nature painting"
+      ],
+      "etsySection": "Original Art",
+      "etsyTitle": "Snowy Chickadee — Original Oil Painting, Chickadee on a Snowy Branch, 8x10, Unframed",
+      "listedOn": "2026-12-28",
+      "mergeKey": "original:snowy chickadee oil painting"
+    },
+    {
+      "id": "handmade-coiled-basket-2",
+      "name": "Handmade Coiled Basket",
+      "category": "gifts",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "other",
+      "oneOfAKind": false,
+      "images": [
+        "images/handmade-coiled-basket-2/9116567334.jpg",
+        "images/handmade-coiled-basket-2/9164383425.jpg",
+        "images/handmade-coiled-basket-2/9164383427.jpg",
+        "images/handmade-coiled-basket-2/9116567344.jpg",
+        "images/handmade-coiled-basket-2/9164383423.jpg",
+        "images/handmade-coiled-basket-2/9116567342.jpg",
+        "images/handmade-coiled-basket-2/9116567346.jpg",
+        "images/handmade-coiled-basket-2/9164383419.jpg"
+      ],
+      "thumbs": [
+        "images/handmade-coiled-basket-2/9116567334-small.jpg",
+        "images/handmade-coiled-basket-2/9164383425-small.jpg",
+        "images/handmade-coiled-basket-2/9164383427-small.jpg",
+        "images/handmade-coiled-basket-2/9116567344-small.jpg",
+        "images/handmade-coiled-basket-2/9164383423-small.jpg",
+        "images/handmade-coiled-basket-2/9116567342-small.jpg",
+        "images/handmade-coiled-basket-2/9116567346-small.jpg",
+        "images/handmade-coiled-basket-2/9164383419-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Handmade Coiled Basket, Black White Grey Yarn Bowl with Red Flower Button, Oval Catch-All for Keys Jewelry Trinkets",
+          "label": "Buy",
+          "price": 38,
+          "etsyListingId": 4650441013,
+          "url": "https://www.etsy.com/listing/4650441013/handmade-coiled-basket-black-white-grey"
+        }
+      ],
+      "description": [
+        "A handmade coiled basket in black, white, and grey yarn and rope, finished with a little red flower button on the rim. Slightly oval, 7.5 inches wide and 4 inches tall — just right for keys, jewelry, or small treasures. Made stitch by stitch, one of a kind. Free shipping."
+      ],
+      "tags": [
+        "coiled basket",
+        "handmade basket",
+        "black white basket",
+        "yarn basket",
+        "catch all bowl",
+        "key bowl",
+        "jewelry dish",
+        "oval basket",
+        "rope basket",
+        "trinket bowl",
+        "boho basket",
+        "gift for her",
+        "flower button"
+      ],
+      "etsySection": "Handmade Baskets",
+      "etsyTitle": "Handmade Coiled Basket, Black White Grey Yarn Bowl with Red Flower Button, Oval Catch-All for Keys Jewelry Trinkets",
+      "listedOn": "2026-12-28",
+      "mergeKey": "other:handmade coiled basket"
     }
   ]
 }
