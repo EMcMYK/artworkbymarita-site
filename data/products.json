@@ -5108,9 +5108,7 @@
           "price": 22.22,
           "etsyListingId": 1845006665,
           "url": "https://www.etsy.com/listing/1845006665/wanamakers-christmas-tree-acrylic",
-          "available": false,
-          "goneOn": "2026-11-30",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -5139,8 +5137,7 @@
       "mergeKey": "other:wanamakers christmas tree acrylic ornament holiday keepsake",
       "thumbs": [
         "images/wanamakers-christmas-tree-acrylic-ornament-holiday-keepsake/6510903470-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "special-thanks-framed-giclee-print",
@@ -6380,9 +6377,7 @@
               "available": true
             }
           ],
-          "available": false,
-          "goneOn": "2026-12-10",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -6415,8 +6410,7 @@
         "images/framed-winter-bird-canvas-print/7358929502-small.jpg",
         "images/framed-winter-bird-canvas-print/7358930408-small.jpg",
         "images/framed-winter-bird-canvas-print/7358931918-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "philadelphia-city-hall-snowy-clock-tower-spiral-notebook",
@@ -8070,9 +8064,7 @@
               "available": true
             }
           ],
-          "available": false,
-          "goneOn": "2026-12-20",
-          "goneWhy": "removed"
+          "available": true
         }
       ],
       "description": [
@@ -8110,8 +8102,7 @@
         "images/white-snowflakes-on-navy-blue-ceramic-ornament/8400617432-small.jpg",
         "images/white-snowflakes-on-navy-blue-ceramic-ornament/8448499301-small.jpg",
         "images/white-snowflakes-on-navy-blue-ceramic-ornament/8400618796-small.jpg"
-      ],
-      "hidden": true
+      ]
     },
     {
       "id": "sassafras-leaves-cyanotype-print",
@@ -12289,6 +12280,415 @@
       "etsyTitle": "Handmade Coiled Basket, Black White Grey Yarn Bowl with Red Flower Button, Oval Catch-All for Keys Jewelry Trinkets",
       "listedOn": "2026-12-28",
       "mergeKey": "other:handmade coiled basket"
+    },
+    {
+      "id": "pussywillows-oil-painting",
+      "name": "Pussywillows Oil painting",
+      "category": "paintings",
+      "subjects": [],
+      "kind": "original",
+      "oneOfAKind": true,
+      "size": "16 × 20 in",
+      "images": [
+        "images/pussywillows-oil-painting/1161094064.jpg"
+      ],
+      "thumbs": [
+        "images/pussywillows-oil-painting/1161094064-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Pussywillows Oil painting",
+          "label": "16 × 20\"",
+          "price": 200,
+          "etsyListingId": 504592194,
+          "url": "https://www.etsy.com/listing/504592194/pussywillows-oil-painting"
+        }
+      ],
+      "description": [
+        "This is a 16x20 inch oil painting of Pussywillows painted against a colorful spring sky with a bird in flight. It is not framed but the sides of the canvas are painted so a frame is not necessary. But it will easily fit into a 16x20 inch frame if you wish to frame it."
+      ],
+      "tags": [
+        "pussywillows",
+        "springtime",
+        "nature",
+        "spring sky",
+        "colorful sky",
+        "painting",
+        "art",
+        "decor",
+        "blue",
+        "oil painting"
+      ],
+      "etsySection": "Original Art",
+      "etsyTitle": "Pussywillows Oil painting",
+      "listedOn": "2017-03-11",
+      "mergeKey": "original:pussywillows oil painting"
+    },
+    {
+      "id": "pussy-willows-still-life",
+      "name": "Pussy Willows Still Life",
+      "category": "paintings",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "original",
+      "oneOfAKind": true,
+      "images": [
+        "images/pussy-willows-still-life/4967740469.jpg",
+        "images/pussy-willows-still-life/4919485640.jpg",
+        "images/pussy-willows-still-life/4967744101.jpg",
+        "images/pussy-willows-still-life/4919489066.jpg",
+        "images/pussy-willows-still-life/4967746861.jpg"
+      ],
+      "thumbs": [
+        "images/pussy-willows-still-life/4967740469-small.jpg",
+        "images/pussy-willows-still-life/4919485640-small.jpg",
+        "images/pussy-willows-still-life/4967744101-small.jpg",
+        "images/pussy-willows-still-life/4919489066-small.jpg",
+        "images/pussy-willows-still-life/4967746861-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Pussy Willows Still Life",
+          "label": "Buy",
+          "price": 150,
+          "etsyListingId": 1470895046,
+          "url": "https://www.etsy.com/listing/1470895046/pussy-willows-still-life"
+        }
+      ],
+      "description": [
+        "This is a colorful still life of pussy willows in a country jar. Painted in oil paints on canvas. This comes ready to hang as it is wired on the back. If you choose to frame it it is a standard size."
+      ],
+      "tags": [
+        "pussy willows",
+        "springtime",
+        "catkins",
+        "still life",
+        "orange",
+        "green",
+        "blue",
+        "nature",
+        "oil painting",
+        "brown",
+        "winters end",
+        "alla prima",
+        "art"
+      ],
+      "etsySection": "Floral Art",
+      "etsyTitle": "Pussy Willows Still Life",
+      "listedOn": "2023-05-18",
+      "mergeKey": "original:pussy willows still life"
+    },
+    {
+      "id": "house-banner",
+      "name": "House Banner",
+      "category": "gifts",
+      "subjects": [],
+      "kind": "print",
+      "oneOfAKind": false,
+      "images": [
+        "images/house-banner/6844794367.jpg"
+      ],
+      "thumbs": [
+        "images/house-banner/6844794367-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "House Banner, Marita McVeigh Art Print, Outdoor Garden Decor, Home Wall Hanging, Unique Gift Idea, Patio Decoration",
+          "label": "Print",
+          "price": 19.55,
+          "etsyListingId": 1889961568,
+          "url": "https://www.etsy.com/listing/1889961568/house-banner-marita-mcveigh-art-print"
+        }
+      ],
+      "description": [
+        "A vibrant and colorful flag featuring the art of Marita McVeigh. Perfect for adding a touch of artistic flair to your garden or house. Ideal for art lovers and those who appreciate unique decor. Great for decorating during holidays, special occasions, or just to add a pop of color to your outdoor space.",
+        "Product features\n- 100% poly poplin-canvas fabric for durability\n- Vibrant colors for a crisp design\n- Comes in two sizes for customization\n- Same design printed on both sides for visibility\n- Features sleeve at top for easy hanging",
+        "Care instructions\n- Clean by wiping with a soft, damp cloth."
+      ],
+      "tags": [
+        "Garden Banner",
+        "House Banner",
+        "Outdoor Decor",
+        "Artistic Design",
+        "Unique Artwork",
+        "Home Decoration",
+        "Special Gift",
+        "Garden Party",
+        "Housewarming Gift",
+        "Nature Inspired",
+        "Decorative Flag",
+        "Artistic Banner",
+        "Outdoor Art"
+      ],
+      "etsySection": "",
+      "etsyTitle": "House Banner, Marita McVeigh Art Print, Outdoor Garden Decor, Home Wall Hanging, Unique Gift Idea, Patio Decoration",
+      "listedOn": "2025-04-16",
+      "mergeKey": "print:house banner"
+    },
+    {
+      "id": "purple-iris-floral-art-garden-banner-outdoor-decor-by-marita",
+      "name": "Purple Iris Floral Art Garden Banner: Outdoor Decor by Marita McVeigh",
+      "category": "gifts",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "other",
+      "oneOfAKind": false,
+      "images": [
+        "images/purple-iris-floral-art-garden-banner-outdoor-decor-by-marita/6917248483.jpg"
+      ],
+      "thumbs": [
+        "images/purple-iris-floral-art-garden-banner-outdoor-decor-by-marita/6917248483-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Purple Iris Floral Art Garden Banner: Outdoor Decor by Marita McVeigh",
+          "label": "Buy",
+          "price": 19.55,
+          "etsyListingId": 4306861303,
+          "url": "https://www.etsy.com/listing/4306861303/purple-iris-floral-art-garden-banner"
+        }
+      ],
+      "description": [
+        "This Purple Iris Floral Art Banner by Marita McVeigh is perfect for adding a touch of beauty to your garden or house. The vibrant colors and elegant design create a serene atmosphere, making it a great addition to any outdoor space. Ideal for those who love floral art and want to showcase their style during spring and summer.",
+        "Product features\n- 100% poly poplin-canvas fabric for durability\n- Vibrant colors for a striking appearance\n- Sleeve at the top for easy display\n- Available in two sizes\n- Double-sided print for visibility from all angles",
+        "Care instructions\n- Clean by wiping with a soft, damp cloth."
+      ],
+      "tags": [
+        "Garden Banner",
+        "Garden House",
+        "House Banner",
+        "Purple Iris",
+        "Floral Art",
+        "Art Design",
+        "Marita McVeigh",
+        "Purple Floral",
+        "Iris Banner",
+        "Home Decor",
+        "Outdoor Decor",
+        "Garden Decor",
+        "House Decoration"
+      ],
+      "etsySection": "",
+      "etsyTitle": "Purple Iris Floral Art Garden Banner: Outdoor Decor by Marita McVeigh",
+      "listedOn": "2025-05-17",
+      "mergeKey": "other:purple iris floral garden banner outdoor by marita mcveigh"
+    },
+    {
+      "id": "petunia-garden-flag-polka-dot-art",
+      "name": "Petunia Garden Flag: Polka Dot Art",
+      "category": "gifts",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "other",
+      "oneOfAKind": false,
+      "images": [
+        "images/petunia-garden-flag-polka-dot-art/7055205091.jpg"
+      ],
+      "thumbs": [
+        "images/petunia-garden-flag-polka-dot-art/7055205091-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Petunia Garden Flag: Polka Dot Art, Outdoor Banner",
+          "label": "Buy",
+          "price": 19.55,
+          "etsyListingId": 4332858289,
+          "url": "https://www.etsy.com/listing/4332858289/petunia-garden-flag-polka-dot-art"
+        }
+      ],
+      "description": [
+        "This Petunias And Polka Dots Art Banner by Marita McVeigh adds a touch of whimsy and color to your garden or house. Perfect for those who love floral designs and want to brighten up their outdoor or indoor space. Ideal for garden enthusiasts, home decorators, and those celebrating springtime or garden parties.",
+        "Product features\n- Lightweight poly poplin-canvas fabric\n- Vibrant colors with crisp printing\n- Two sizes available\n- Double-sided design with black inside lining\n- Features sleeve at the top",
+        "Care instructions\n- Clean by wiping with a soft, damp cloth.",
+        "I have partnered with a Printing Co who will ship this product directly to you. Please allow a few extra days for shipping."
+      ],
+      "tags": [
+        "Garden Banner",
+        "House Banner",
+        "Outdoor Decor",
+        "Artistic Banner",
+        "Floral Design",
+        "Polka Dot Art",
+        "Home Decor",
+        "Unique Garden Flag",
+        "Petunia Art",
+        "Housewarming Gift",
+        "Colorful Banner",
+        "Marita McVeigh Art",
+        "Decorative Flag"
+      ],
+      "etsySection": "",
+      "etsyTitle": "Petunia Garden Flag: Polka Dot Art, Outdoor Banner",
+      "listedOn": "2025-07-09",
+      "mergeKey": "other:petunia garden flag polka dot"
+    },
+    {
+      "id": "silhouette-lilac-pattern-garden-flag",
+      "name": "Silhouette Lilac Pattern Garden Flag",
+      "category": "cyanotypes",
+      "subjects": [
+        "Florals"
+      ],
+      "kind": "print",
+      "oneOfAKind": false,
+      "size": "12 × 18 in",
+      "images": [
+        "images/silhouette-lilac-pattern-garden-flag/8031550959.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983607080.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983607494.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983607852.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983608742.jpg"
+      ],
+      "thumbs": [
+        "images/silhouette-lilac-pattern-garden-flag/8031550959-small.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983607080-small.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983607494-small.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983607852-small.jpg",
+        "images/silhouette-lilac-pattern-garden-flag/7983608742-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Silhouette Lilac Pattern Garden Flag | House Banner, Botanical Navy Print Cyanotype Sunprint",
+          "label": "Print, 12 × 18\"",
+          "price": 22.99,
+          "etsyListingId": 4499372911,
+          "url": "https://www.etsy.com/listing/4499372911/silhouette-lilac-pattern-garden-flag"
+        }
+      ],
+      "description": [
+        "This garden & house banner brings a quiet, artful moment to your porch or garden. Deep indigo washes form the backdrop while pale botanical silhouettes float across the surface, like leaves pressed against a twilight sky. It reads as both modern and handmade—a subtle statement that calms the walkway and invites a closer look. Hang it from a standard garden pole to add layered texture to potted plants, line a front path for seasonal change, or tuck it beside a cozy entryway to catch the eye of neighbors and friends. From the original cyanotype of lilacs by Marita McVeigh",
+        "Product features\n- Lightweight poly poplin-canvas for crisp drape\n- Vibrant, high-resolution color printing\n- Sleeve at the top fits standard flagpoles or stands\n- Printed on both sides with black inner lining\n- Available in two sizes: 12\"×18\" and 24.5\"×32\"",
+        "Care instructions\n- Clean by wiping with a soft, damp cloth."
+      ],
+      "tags": [
+        "garden flag",
+        "house decor",
+        "garden banner",
+        "outdoor flag",
+        "plant silhouette",
+        "navy garden",
+        "botanical flag",
+        "yard decor",
+        "porch banner",
+        "floral flag",
+        "home garden",
+        "summer decor",
+        "mother's day"
+      ],
+      "etsySection": "",
+      "etsyTitle": "Silhouette Lilac Pattern Garden Flag | House Banner, Botanical Navy Print Cyanotype Sunprint",
+      "listedOn": "2026-05-04",
+      "mergeKey": "print:silhouette lilac pattern garden flag"
+    },
+    {
+      "id": "indigo-fern-cyanotype-spun-polyester-square-pillow",
+      "name": "Indigo Fern Cyanotype Spun Polyester Square Pillow",
+      "category": "cyanotypes",
+      "subjects": [
+        "Leaves",
+        "Beach"
+      ],
+      "kind": "other",
+      "oneOfAKind": false,
+      "images": [
+        "images/indigo-fern-cyanotype-spun-polyester-square-pillow/8134488379.jpg"
+      ],
+      "thumbs": [
+        "images/indigo-fern-cyanotype-spun-polyester-square-pillow/8134488379-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Indigo Fern Cyanotype Spun Polyester Square Pillow | Botanical Blue Throw Pillow",
+          "label": "Buy",
+          "price": 34.8,
+          "etsyListingId": 4514839131,
+          "url": "https://www.etsy.com/listing/4514839131/indigo-fern-cyanotype-spun-polyester"
+        }
+      ],
+      "description": [
+        "A hand-dyed indigo pillow that brings a quiet, natural rhythm to your living space. Deep blue tones and fern-like impressions create a soothing focal point — like a moment spent bending over a shady forest pool. The spun polyester cover holds the pattern crisp and wrinkle-free, while the generously sized recycled polyester insert gives the cushion a plump, polished look. Double-sided printing means the design reads from every angle, and the concealed beige zipper keeps the silhouette clean. Place it on a reading chair, layered on a sofa, or on a low bed to add a calm, nature-driven accent that ages gracefully.\nThe art design is by Marita McVeigh.\nProduct features\n- 100% spun polyester cover — resists wrinkles and keeps print sharp\n- Double-sided print for full coverage and visual impact\n- Recycled polyester insert arrives slightly oversized for extra volume\n- Concealed beige zipper with metal head for a clean finish\n- Insert shipped separately (vacuum-packed) to minimize creasing",
+        "Care instructions\n- Remove the pillow cover. Pre-treat the stains with soft cloth or bristle brush that had been soaked in warm soapy water. Machine wash, max 40°C (104°F), normal cycle. Do not bleach, tumble dry on low, do not dry-clean. Iron, steam, or dry low heat only. Fluff to reshape when assembling it back together."
+      ],
+      "tags": [
+        "blue pillow",
+        "fern pillow",
+        "botanical decor",
+        "coastal throw",
+        "indigo cushion",
+        "nature pillow",
+        "boho home",
+        "tropical pillow",
+        "cottagecore decor",
+        "summer decor",
+        "living room",
+        "patio cushion",
+        "housewarming gift"
+      ],
+      "etsySection": "",
+      "etsyTitle": "Indigo Fern Cyanotype Spun Polyester Square Pillow | Botanical Blue Throw Pillow",
+      "listedOn": "2026-06-01",
+      "mergeKey": "other:indigo fern cyanotype spun polyester square pillow"
+    },
+    {
+      "id": "cyanotype-ferns-garden-and-house-banner",
+      "name": "Cyanotype Ferns Garden & House Banner",
+      "category": "cyanotypes",
+      "subjects": [
+        "Leaves"
+      ],
+      "kind": "other",
+      "oneOfAKind": false,
+      "size": "12 × 18 in",
+      "images": [
+        "images/cyanotype-ferns-garden-and-house-banner/8134514817.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8134515209.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8134515685.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8134516115.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8086609374.jpg"
+      ],
+      "thumbs": [
+        "images/cyanotype-ferns-garden-and-house-banner/8134514817-small.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8134515209-small.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8134515685-small.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8134516115-small.jpg",
+        "images/cyanotype-ferns-garden-and-house-banner/8086609374-small.jpg"
+      ],
+      "options": [
+        {
+          "title": "Cyanotype Ferns Garden & House Banner | Blue Botanical Flag",
+          "label": "12 × 18\"",
+          "price": 22.99,
+          "etsyListingId": 4514843360,
+          "url": "https://www.etsy.com/listing/4514843360/cyanotype-ferns-garden-house-banner-blue"
+        }
+      ],
+      "description": [
+        "A hand-touched garden banner that brings a quiet, artful pause to your porch or yard. Deep indigo and cyan ferns shimmer across both sides of the fabric, like a fern-frond study pressed in moonlight. The lightweight poly poplin-canvas hangs fluidly from a top sleeve, catching breeze and shade in equal measure. It reads like a little outdoor painting — calming, botanical, and slightly wild — and settles into the rhythm of slow mornings, evening teas, and guests who notice details.\nArt design is by Marita McVeigh.\nThis banner slips onto a standard garden pole or display stand and becomes a subtle signature outside your home. It doesn’t shout; it suggests — a blue corner of fern shadow that complements rustic wood, painted trim, or stone paths. Use it when you want your outdoor space to feel curated and quietly personal during seasonal gatherings or calm solo moments in the garden.",
+        "Product features\n- Lightweight 100% poly poplin-canvas for a soft, painterly drape\n- Vivid, high-resolution printing with bright, crisp colors\n- Double-sided print with design flipped along the long edge\n- Top sleeve fits standard garden poles or display stands\n- Available in two sizes: 12\"×18\" and 24.5\"×32\" (pole and fasteners not included)",
+        "Care instructions\n- Clean by wiping with a soft, damp cloth."
+      ],
+      "tags": [
+        "garden flag",
+        "house banner",
+        "fern decor",
+        "blue garden",
+        "outdoor flag",
+        "yard banner",
+        "fern print",
+        "botanical flag",
+        "spring decor",
+        "summer garden",
+        "patio decor",
+        "home entrance",
+        "plant lover"
+      ],
+      "etsySection": "",
+      "etsyTitle": "Cyanotype Ferns Garden & House Banner | Blue Botanical Flag",
+      "listedOn": "2026-06-01",
+      "mergeKey": "other:cyanotype ferns garden house banner"
     }
   ]
 }
