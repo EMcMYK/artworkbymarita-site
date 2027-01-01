@@ -1257,7 +1257,10 @@
           "label": "Original, 11 × 14\"",
           "price": 68,
           "etsyListingId": 727745943,
-          "url": "https://www.etsy.com/listing/727745943/beach-day-original-watercolor"
+          "url": "https://www.etsy.com/listing/727745943/beach-day-original-watercolor",
+          "available": false,
+          "goneOn": "2027-01-01",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -1271,7 +1274,8 @@
       "thumbs": [
         "images/beach-day-original-watercolor/2017777723-small.jpg",
         "images/beach-day-original-watercolor/1970223090-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "splashing-ducks-original-gouache",
@@ -1602,7 +1606,10 @@
           "label": "Original",
           "price": 320,
           "etsyListingId": 768880662,
-          "url": "https://www.etsy.com/listing/768880662/waterlilies-original-oil-painting"
+          "url": "https://www.etsy.com/listing/768880662/waterlilies-original-oil-painting",
+          "available": false,
+          "goneOn": "2027-01-01",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -1627,7 +1634,8 @@
         "images/waterlilies-original-oil-painting/2207765756-small.jpg",
         "images/waterlilies-original-oil-painting/2207765810-small.jpg",
         "images/waterlilies-original-oil-painting/2207765866-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "white-covered-bridge-original-oil-painting",
@@ -8444,7 +8452,10 @@
           "label": "Original, 5 × 7\"",
           "price": 50,
           "etsyListingId": 4565607784,
-          "url": "https://www.etsy.com/listing/4565607784/black-eyed-susans-original-cyanotype"
+          "url": "https://www.etsy.com/listing/4565607784/black-eyed-susans-original-cyanotype",
+          "available": false,
+          "goneOn": "2027-01-01",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -8476,7 +8487,8 @@
         "images/black-eyed-susan-s/8453617566-small.jpg",
         "images/black-eyed-susan-s/8501470105-small.jpg",
         "images/black-eyed-susan-s/8501470091-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "two-daisies-cyanotype-print",
