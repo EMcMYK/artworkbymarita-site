@@ -871,7 +871,10 @@
           "label": "Original, 12 × 16\"",
           "price": 100,
           "etsyListingId": 491992294,
-          "url": "https://www.etsy.com/listing/491992294/the-silvery-moon-original-watercolor"
+          "url": "https://www.etsy.com/listing/491992294/the-silvery-moon-original-watercolor",
+          "available": false,
+          "goneOn": "2027-01-02",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -898,7 +901,8 @@
       "mergeKey": "original:the silvery moon watercolor painting",
       "thumbs": [
         "images/the-silvery-moon-original-watercolor-painting/1122557138-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "lilacs-original-watercolor-painting",
@@ -8511,7 +8515,10 @@
           "label": "Print, 11 × 14\"",
           "price": 45,
           "etsyListingId": 4566281868,
-          "url": "https://www.etsy.com/listing/4566281868/two-daisies-cyanotype-print"
+          "url": "https://www.etsy.com/listing/4566281868/two-daisies-cyanotype-print",
+          "available": false,
+          "goneOn": "2027-01-02",
+          "goneWhy": "removed"
         }
       ],
       "description": [
@@ -8540,7 +8547,8 @@
         "images/two-daisies-cyanotype-print/8506511227-small.jpg",
         "images/two-daisies-cyanotype-print/8506511235-small.jpg",
         "images/two-daisies-cyanotype-print/8458663094-small.jpg"
-      ]
+      ],
+      "hidden": true
     },
     {
       "id": "maggie-in-the-garden-print",
@@ -12268,6 +12276,13 @@
           "price": 38,
           "etsyListingId": 4650441013,
           "url": "https://www.etsy.com/listing/4650441013/handmade-coiled-basket-black-white-grey"
+        },
+        {
+          "title": "Handmade Coiled Basket, Blue Navy White T-Shirt Yarn Bowl with Flower Button, Catch-All for Keys Jewelry Trinkets",
+          "label": "Buy",
+          "price": 38,
+          "etsyListingId": 4653388609,
+          "url": "https://www.etsy.com/listing/4653388609/handmade-coiled-basket-blue-navy-white-t"
         }
       ],
       "description": [
